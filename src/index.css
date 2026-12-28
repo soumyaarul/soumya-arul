@@ -797,8 +797,8 @@ button {
 }
 .crest-text {
   font-family: var(--font-mono);
-  font-size: 8.6px;
-  letter-spacing: 0.24em;
+  font-size: 7.4px;
+  letter-spacing: 0.14em;
   fill: #e8cfa0;
   text-transform: uppercase;
 }

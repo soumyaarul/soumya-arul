@@ -51,8 +51,8 @@ export default function About({ onPreviewResume }) {
                     />
                   </defs>
                   <text className="crest-text">
-                    <textPath href="#crestCircle" startOffset="0%">
-                      TALENT · HR OPS · AI &amp; DATA · A. SOUMYA ·
+                    <textPath href="#crestCircle" startOffset="0%" textLength="266" lengthAdjust="spacing">
+                      TALENT · HR OPS · AI &amp; DS · A. SOUMYA ·
                     </textPath>
                   </text>
                 </svg>
