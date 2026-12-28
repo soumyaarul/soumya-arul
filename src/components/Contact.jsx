@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { Check, Copy, Github, Linkedin, Phone } from 'lucide-react';
+import { Check, Copy, Download, Eye, Github, Linkedin, Phone } from 'lucide-react';
 import { profile } from '../data/profile';
 import Reveal from './Reveal';
 import TiltCard from './TiltCard';
 
-export default function Contact() {
+export default function Contact({ onPreviewResume }) {
   const [copied, setCopied] = useState(false);
 
   const handleCopy = async () => {
@@ -45,6 +45,25 @@ export default function Contact() {
               <button type="button" className="copy-btn" onClick={handleCopy}>
                 {copied ? <Check size={14} /> : <Copy size={14} />}
                 <span>{copied ? 'Copied' : 'Copy Email'}</span>
+              </button>
+            </div>
+
+            <div className="contact-resume-row">
+              <a
+                href="/A_Soumya_Resume.pdf"
+                download="A_Soumya_Resume.pdf"
+                className="btn-primary btn-sm"
+              >
+                <Download size={14} />
+                <span>Download Resume PDF</span>
+              </a>
+              <button
+                type="button"
+                onClick={onPreviewResume}
+                className="btn-secondary btn-sm"
+              >
+                <Eye size={14} />
+                <span>Preview Resume</span>
               </button>
             </div>
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDownRight, Mail } from 'lucide-react';
+import { ArrowDownRight, Download, Mail } from 'lucide-react';
 import { profile } from '../data/profile';
 
 export default function Hero() {
@@ -28,9 +28,17 @@ export default function Hero() {
               <span>Explore Journey</span>
               <ArrowDownRight size={16} />
             </a>
-            <a href="#contact" className="btn-secondary">
-              <Mail size={15} />
-              <span>Get in Touch</span>
+            <a
+              href="/A_Soumya_Resume.pdf"
+              download="A_Soumya_Resume.pdf"
+              className="btn-secondary"
+            >
+              <Download size={15} />
+              <span>Resume PDF</span>
+            </a>
+            <a href="#contact" className="hero-text-link">
+              <Mail size={14} />
+              <span>Contact</span>
             </a>
           </div>
 

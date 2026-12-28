@@ -8,9 +8,12 @@ import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Certifications from './components/Certifications';
 import Contact from './components/Contact';
+import SectionRail from './components/SectionRail';
+import ResumeModal from './components/ResumeModal';
 
 export default function App() {
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [resumeOpen, setResumeOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => {
@@ -35,11 +38,12 @@ export default function App() {
       </div>
 
       <Navbar />
+      <SectionRail />
 
       <main className="app-shell">
         <Hero />
         <div className="section-divider" />
-        <About />
+        <About onPreviewResume={() => setResumeOpen(true)} />
         <div className="section-divider" />
         <Expertise />
         <div className="section-divider" />
@@ -49,8 +53,10 @@ export default function App() {
         <div className="section-divider" />
         <Certifications />
         <div className="section-divider" />
-        <Contact />
+        <Contact onPreviewResume={() => setResumeOpen(true)} />
       </main>
+
+      <ResumeModal open={resumeOpen} onClose={() => setResumeOpen(false)} />
     </>
   );
 }

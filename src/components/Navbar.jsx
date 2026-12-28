@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Menu, X, ArrowUpRight } from 'lucide-react';
+import { Menu, X, ArrowUpRight, Download } from 'lucide-react';
 import { profile } from '../data/profile';
 
 const NAV_ITEMS = [
@@ -60,10 +60,21 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <a href="#contact" className="nav-cta">
-          <span>Connect</span>
-          <ArrowUpRight size={14} />
-        </a>
+        <div className="nav-actions">
+          <a
+            href="/A_Soumya_Resume.pdf"
+            download="A_Soumya_Resume.pdf"
+            className="nav-resume-btn"
+            aria-label="Download Resume PDF"
+            title="Download Resume (PDF)"
+          >
+            <Download size={14} />
+          </a>
+          <a href="#contact" className="nav-cta">
+            <span>Connect</span>
+            <ArrowUpRight size={14} />
+          </a>
+        </div>
 
         <button
           type="button"
@@ -82,6 +93,16 @@ export default function Navbar() {
             {item.label}
           </a>
         ))}
+        <a
+          href="/A_Soumya_Resume.pdf"
+          download="A_Soumya_Resume.pdf"
+          className="btn-primary"
+          onClick={() => setMenuOpen(false)}
+          style={{ marginTop: 8, fontFamily: 'var(--font-sans)', fontSize: '0.8rem' }}
+        >
+          <Download size={15} />
+          <span>Download Resume PDF</span>
+        </a>
         <a
           href="#contact"
           style={{ color: 'var(--gold-light)' }}
