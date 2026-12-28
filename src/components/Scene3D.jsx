@@ -131,11 +131,11 @@ export default function Scene3D() {
       // 1. Inner brushed champagne-gold torus knot
       const knotGeo = new THREE.TorusKnotGeometry(0.68, 0.056, 220, 24, 2, 3);
       const knotMat = new THREE.MeshStandardMaterial({
-        color: 0xd8b982,
+        color: 0xe6c893,
         metalness: 0.96,
-        roughness: 0.18,
-        emissive: 0x261b0b,
-        emissiveIntensity: 0.35,
+        roughness: 0.14,
+        emissive: 0x4d3412,
+        emissiveIntensity: 0.65,
       });
       const knotMesh = new THREE.Mesh(knotGeo, knotMat);
       sculpture.add(knotMesh);
@@ -144,16 +144,16 @@ export default function Scene3D() {
       // 2. Outer translucent smoked-pearl crystal shell
       const shellGeo = new THREE.IcosahedronGeometry(1.16, 1);
       const shellMat = new THREE.MeshPhysicalMaterial({
-        color: 0x1d1a1f,
-        metalness: 0.12,
-        roughness: 0.16,
-        transmission: 0.72,
-        thickness: 1.5,
-        ior: 1.48,
-        iridescence: 0.48,
-        iridescenceIOR: 1.32,
+        color: 0x1a171c,
+        metalness: 0.1,
+        roughness: 0.12,
+        transmission: 0.8,
+        thickness: 1.15,
+        ior: 1.45,
+        iridescence: 0.45,
+        iridescenceIOR: 1.3,
         transparent: true,
-        opacity: 0.92,
+        opacity: 0.78,
       });
       const shellMesh = new THREE.Mesh(shellGeo, shellMat);
       sculpture.add(shellMesh);
